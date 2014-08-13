@@ -2,7 +2,7 @@
 
 1. Activity
 1. Functionality
-1. Rejection reason - says that the given task has been rejected and why
+1. Rejection reason
 
 ## Activity labels
 Give information on what type of work will be/ has been involved in completing the given task. The activity label title are prefixed with 'a'. 
@@ -21,3 +21,9 @@ Inform which functionality of the application will be/ has been affected by the 
 * import - the data import functionality
 * restful-api - the restful api of the system
 * search - the search functionaly based on solr (judgment search, court search etc.)
+
+## Rejection reason
+The rejection reason labels say that the task has been rejected and why. This kind of labels are prefixed with 'r'.
+* duplicate - the task is a duplicate of some other task
+* invalid - the task is invalid, i.e. it provides incorrect information or it does not make any sense in case of the saos system
+* wontfix - the task will not be accomplished because the system works as expected or the reported issue does not matter or there are too many resources needed to accomplish it.
