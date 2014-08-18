@@ -15,7 +15,7 @@ In some cases you will want only some specific attributes initialized - if it is
 
 # Full initialization implementation
 
-The 'AndInitialize' methods use InitializingVisitor internally. The visior is passed to the accept method of the given DataObject. The accept method does two things:
+The 'AndInitialize' methods use the InitializingVisitor internally. The visior is passed to the accept method of the given DataObject. The accept method does two things:
 - executes a proper (depending on passed argument) 'visit' method of the passed visitor 
 - invokes 'passVisitorDown' method which passes the visior to referenced objects.
 [You will find more information on these two methods in their comments]
