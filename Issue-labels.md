@@ -13,6 +13,7 @@ Give information on what type of work will be/ has been involved in completing t
 * impl - write new code that add or changes some functionality
 * question - anwser the asked question
 * refactor - change the code but only in respect to its quality, not meaning or functionality
+* wiki - describe the specified concept/ problem/ solution etc. on wiki pages
 
 ## Functionality labels
 Inform which functionality of the application will be/ has been affected by the task. The label titles are prefixed with 'f'.
