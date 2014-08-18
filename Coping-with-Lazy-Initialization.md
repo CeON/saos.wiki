@@ -22,7 +22,7 @@ The 'AndInitialize' methods use the InitializingVisitor internally. The visior i
 [You will find more information on these two methods in their comments]
 
 If you want to initialize a new sub-object of the given object-tree you should do one of 2 steps:
-- if the object is an exclusive part of the tree - pass the visitor to this object (use the passVisitorDown of the 'upper' object)
+- if the object is an exclusive part of the tree - pass the visitor to this object (use the passVisitorDown of the referencing object)
 - if the object is 'outside' the tree or you cannot pass the visitor to it (because it is not a DataObject) - write specialized visit method in the InitializingVisitor.
 
 
