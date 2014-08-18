@@ -18,7 +18,8 @@ In some cases you will want only some specific attributes initialized - if it is
 The 'AndInitialize' methods use the InitializingVisitor internally. The visior is passed to the accept method of the given DataObject. The accept method does two things:
 - executes a proper (depending on passed argument) 'visit' method of the passed visitor 
 - invokes 'passVisitorDown' method which passes the visior to referenced objects.
-[You will find more information on these two methods in their comments]
+
+<small>[You will find more information on these two methods in their comments]</small>
 
 If you want to initialize a new sub-object of the given object-tree you should do one of 2 steps:
 - if the object is exclusive part of the tree - pass the visitor to this object
