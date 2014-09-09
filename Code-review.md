@@ -20,25 +20,20 @@ In short the process of code review is as following:
 Based on: http://java.dzone.com/articles/java-code-review-checklist
 	
 
-## Clean code
+## General /clean code/
 
+* **Adhere to generally accepted naming conventions**
 * **Use Intention-Revealing Names**
 * **Classes should be small and focused (max. 20 methods)!**
 * **Functions should be small and focused (max. 20 lines)!**
-* **Don't Repeat Yourself (Avoid Duplication)**
-* **Use Exceptions rather than Return codes or nulls**
 * **Avoid duplication of code**
-* **Prefer runtime exceptions** 
-* **Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors**
-* **Favor the use of standard exceptions**
-* **Don't ignore exceptions**
 * **Check parameters for validity**
 * **Return empty arrays or collections, not nulls**
 * **Minimize the accessibility of classes and members**
 * **In public classes, use accessor methods, not public fields**
-* **Adhere to generally accepted naming conventions**
 * **Use enums instead of int constants**
 * **Always override hashCode when you override equals**
+
 * Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
@@ -49,6 +44,17 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * Prefer executors to tasks and threads
 * Document thread safety
 
+
+## Exceptions
+* **Use Exceptions rather than Return codes or nulls**
+* **Prefer runtime exceptions** 
+* **Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors**
+* **Favor the use of standard exceptions**
+* **Don't ignore exceptions**
+
+## Tests
+* **Write unit tests for every business method **
+* **Write integration/functional tests for the given functionality**
 
 ## Security
 
