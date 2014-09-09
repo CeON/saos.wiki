@@ -28,21 +28,39 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **Don't Repeat Yourself (Avoid Duplication)**
 * **Use Exceptions rather than Return codes or nulls**
 * **Avoid duplication of code**
+* **Prefer runtime exceptions** 
+* **Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors**
+* **Favor the use of standard exceptions**
+* **Don't ignore exceptions**
+* **Check parameters for validity**
+* **Return empty arrays or collections, not nulls**
+* **Minimize the accessibility of classes and members**
+* **In public classes, use accessor methods, not public fields**
+* **Adhere to generally accepted naming conventions**
+* **Use enums instead of int constants**
+* **Always override hashCode when you override equals**
+* Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
+* Refer to objects by their interfaces
+* Avoid finalizers
+* Use marker interfaces to define types
+* Synchronize access to shared mutable data
+* Prefer executors to tasks and threads
+* Document thread safety
+
 
 ## Security
 
 * **Beware injection inclusion - do not join parameters with query 'by hand', use dedicated mechanisms**
-* **Beware cross site scripting attack - always escape untrusted input before printing (e.g. use <c:out in jsp) **
-* Limit the accessibility of packages, classes, interfaces, methods, and fields
-* Limit the extensibility of classes and methods (by making it final)
-* Validate inputs (for valid data, size, range, boundary conditions, etc)
-* Input into a system should be checked for valid data size and range
-* Avoid excessive logs for unusual behavior
-* Release resources (Streams, Connections, etc) in all cases
+* **Beware cross site scripting attack - always escape untrusted input before printing (e.g. use <c:out in jsp)**
+* **Validate inputs (for valid data, size, range, boundary conditions, etc)* Limit the accessibility of packages, classes, interfaces, methods, and fields**
+* **Release resources (Streams, Connections, etc) in all cases**
 * Purge sensitive information from exceptions (exposing file path, internals of the system, configuration)
 * Do not log highly sensitive information
+* Limit the extensibility of classes and methods (by making it final)
+* Input into a system should be checked for valid data size and range
+* Avoid excessive logs for unusual behavior
 * Consider purging highly sensitive from memory after use 
 * Define wrappers around native methods (not declare a native method public)
 * Make public static fields final (to avoid caller changing the value)
@@ -52,34 +70,14 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 
 ## Performance
 
+* **Limit database queries**
+* **Count instead on list.size()**
+* **Load only necessary objects (lazy loading) in the given situation**
+* **Beware the performance of string concatenation**
 * Avoid excessive synchronization
 * Keep Synchronized Sections Small
-* Beware the performance of string concatenation
 * Avoid creating unnecessary objects
-* Limit database queries
-* Count instead on list.size()
-* Load only necessary objects (lazy loading) in the given situation
 
-## General
-
-* Prefer runtime exceptions 
-* Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors
-* Favor the use of standard exceptions
-* Don't ignore exceptions
-* Check parameters for validity
-* Return empty arrays or collections, not nulls
-* Minimize the accessibility of classes and members
-* In public classes, use accessor methods, not public fields
-* Minimize the scope of local variables
-* Refer to objects by their interfaces
-* Adhere to generally accepted naming conventions
-* Avoid finalizers
-* Always override hashCode when you override equals
-* Use enums instead of int constants
-* Use marker interfaces to define types
-* Synchronize access to shared mutable data
-* Prefer executors to tasks and threads
-* Document thread safety
 
 
 
