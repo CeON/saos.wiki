@@ -33,7 +33,6 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **In public classes, use accessor methods, not public fields**
 * **Use enums instead of int constants**
 * **Always override hashCode when you override equals**
-
 * Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
@@ -53,7 +52,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **Don't ignore exceptions**
 
 ## Tests
-* **Write unit tests for every business method **
+* **Write unit tests for every business method**
 * **Write integration/functional tests for the given functionality**
 
 ## Security
@@ -77,7 +76,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 ## Performance
 
 * **Limit database queries**
-* **Count instead on list.size()**
+* **Count instead of list.size()**
 * **Load only necessary objects (lazy loading) in the given situation**
 * **Beware the performance of string concatenation**
 * Avoid excessive synchronization
