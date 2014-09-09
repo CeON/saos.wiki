@@ -33,6 +33,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **In public classes, use accessor methods, not public fields**
 * **Use enums instead of int constants**
 * **Always override hashCode when you override equals**
+
 * Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
@@ -61,6 +62,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **Beware cross site scripting attack - always escape untrusted input before printing (e.g. use <c:out in jsp)**
 * **Validate inputs (for valid data, size, range, boundary conditions, etc)* Limit the accessibility of packages, classes, interfaces, methods, and fields**
 * **Release resources (Streams, Connections, etc) in all cases**
+
 * Purge sensitive information from exceptions (exposing file path, internals of the system, configuration)
 * Do not log highly sensitive information
 * Limit the extensibility of classes and methods (by making it final)
@@ -79,6 +81,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **Count instead of list.size()**
 * **Load only necessary objects (lazy loading) in the given situation**
 * **Beware the performance of string concatenation**
+
 * Avoid excessive synchronization
 * Keep Synchronized Sections Small
 * Avoid creating unnecessary objects
