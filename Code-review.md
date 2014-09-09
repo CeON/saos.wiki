@@ -33,20 +33,18 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 
 ## Security
 
-* Minimize the accessibility of classes and members
+* **Beware injection inclusion - do not join parameters with query 'by hand', use dedicated mechanisms**
+* **Beware cross site scripting attack - always escape untrusted input before printing (e.g. use <c:out in jsp) **
+* Limit the accessibility of packages, classes, interfaces, methods, and fields
+* Limit the extensibility of classes and methods (by making it final)
+* Validate inputs (for valid data, size, range, boundary conditions, etc)
 * Input into a system should be checked for valid data size and range
 * Avoid excessive logs for unusual behavior
 * Release resources (Streams, Connections, etc) in all cases
 * Purge sensitive information from exceptions (exposing file path, internals of the system, configuration)
 * Do not log highly sensitive information
 * Consider purging highly sensitive from memory after use 
-* Do not join parameters with query 'by hand' (beware injection inclusion), use dedicated mechanisms
-* Limit the accessibility of packages,classes, interfaces, methods, and fields
-* Limit the extensibility of classes and methods (by making it final)
-* Validate inputs (for valid data, size, range, boundary conditions, etc)
-* Validate output from untrusted objects as input
 * Define wrappers around native methods (not declare a native method public)
-* Treat output from untrusted object as input
 * Make public static fields final (to avoid caller changing the value)
 * Avoid exposing constructors of sensitive classes
 * Avoid serialization for security-sensitive classes
