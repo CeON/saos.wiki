@@ -53,7 +53,8 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 
 ## Tests
 * **Write unit tests for every business method**
-* **Write integration/functional tests for the given functionality**
+* **Write integration/functional tests for the prepared functionality**
+* **Do not forget to adjust tests to changes in the existing functionalities**
 
 ## Security
 
