@@ -1,0 +1,88 @@
+# The Code Review Process
+
+We use Pull Request in GitHub's Shared Repository Model. 
+The nice description of the method used: http://wujingyue.blogspot.com/2012/12/pull-request-and-code-review-in-githubs.html.
+
+In short the process of code review is as following:
+
+1. Create a feature branch: **_git checkout -b feature_branch_name_**
+1. Make your changes
+1. Commit your changes
+1. Push them: _**git push origin feature_branch_name**_
+1. Issue a pull request on github (master as the base branch, feature as the head branch)
+1. Wait for changes to be accepted. If you are asked to revise your changes, edit your branch and push the changes.
+1. Clean up your history: **_git rebase master_**
+1. Merge the feature branch into master: _**git checkout master**_ and then _**git merge feature_branch_name**_ (or git merge --squash feature_branch_name)
+1. Push the changes to the master branch: _**git push origin master**_
+1. Delete the feature branch: _**git branch -D feature_branch_name**_ and then _**git push origin :feature_branch_name**_
+
+# The Code Review Common Checklist
+Based on: http://java.dzone.com/articles/java-code-review-checklist
+	
+
+## Clean code
+
+* **Use Intention-Revealing Names**
+* **Classes should be small and focused (max. 20 methods)!**
+* **Functions should be small and focused (max. 20 lines)!**
+* **Don't Repeat Yourself (Avoid Duplication)**
+* **Use Exceptions rather than Return codes or nulls**
+* **Avoid duplication of code**
+* Explain yourself in code - Comments
+* Make sure the code formatting is applied
+
+## Security
+
+* Minimize the accessibility of classes and members
+* Input into a system should be checked for valid data size and range
+* Avoid excessive logs for unusual behavior
+* Release resources (Streams, Connections, etc) in all cases
+* Purge sensitive information from exceptions (exposing file path, internals of the system, configuration)
+* Do not log highly sensitive information
+* Consider purging highly sensitive from memory after use 
+* Do not join parameters with query 'by hand' (beware injection inclusion), use dedicated mechanisms
+* Limit the accessibility of packages,classes, interfaces, methods, and fields
+* Limit the extensibility of classes and methods (by making it final)
+* Validate inputs (for valid data, size, range, boundary conditions, etc)
+* Validate output from untrusted objects as input
+* Define wrappers around native methods (not declare a native method public)
+* Treat output from untrusted object as input
+* Make public static fields final (to avoid caller changing the value)
+* Avoid exposing constructors of sensitive classes
+* Avoid serialization for security-sensitive classes
+* Guard sensitive data during serialization
+
+## Performance
+
+* Avoid excessive synchronization
+* Keep Synchronized Sections Small
+* Beware the performance of string concatenation
+* Avoid creating unnecessary objects
+* Limit database queries
+* Count instead on list.size()
+* Load only necessary objects (lazy loading) in the given situation
+
+## General
+
+* Prefer runtime exceptions 
+* Use checked exceptions for (really) recoverable conditions and runtime exceptions for programming errors
+* Favor the use of standard exceptions
+* Don't ignore exceptions
+* Check parameters for validity
+* Return empty arrays or collections, not nulls
+* Minimize the accessibility of classes and members
+* In public classes, use accessor methods, not public fields
+* Minimize the scope of local variables
+* Refer to objects by their interfaces
+* Adhere to generally accepted naming conventions
+* Avoid finalizers
+* Always override hashCode when you override equals
+* Use enums instead of int constants
+* Use marker interfaces to define types
+* Synchronize access to shared mutable data
+* Prefer executors to tasks and threads
+* Document thread safety
+
+
+
+
