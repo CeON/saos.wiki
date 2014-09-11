@@ -22,6 +22,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 
 ## General /clean code/
 
+* **Mind the project coding conventions**
 * **Adhere to generally accepted naming conventions**
 * **Use Intention-Revealing Names**
 * **Classes should be small and focused (max. 20 methods)!**
