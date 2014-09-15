@@ -35,7 +35,7 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **In public classes, use accessor methods, not public fields**
 * **Use enums instead of int constants**
 * **Always override hashCode when you override equals**
-* **Prefer the org.joda date library to the standard java date library *
+* **Prefer the org.joda date library to the standard java date library**
 * Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
