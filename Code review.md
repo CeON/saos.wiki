@@ -4,8 +4,7 @@ We use Pull Request in GitHub's Shared Repository Model.
 The nice description of the method used: http://wujingyue.blogspot.com/2012/12/pull-request-and-code-review-in-githubs.html.
 
 In short the process of code review is as following:
-
-1. Create a feature branch: **_git checkout -b feature_branch_name_**
+1. Create a feature branch: **_git checkout -b feature_branch_name_** [feature_branch_name should start with your github login]
 1. Make your changes
 1. Commit your changes
 1. [Optionally, so the pull request will be more up-to-date] Clean up your history: **_git rebase master_**
