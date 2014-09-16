@@ -35,7 +35,10 @@ Based on: http://java.dzone.com/articles/java-code-review-checklist
 * **In public classes, use accessor methods, not public fields**
 * **Use enums instead of int constants**
 * **Always override hashCode when you override equals**
-* **Prefer the org.joda date library to the standard java date library**
+* **Use the org.joda date library instead of standard java date library**
+* **Group classes into packages by their functionality, not type of service**
+* Divide class methods into sections: getters, setters, private, logic etc.
+* Use curly braces also for one-line code blocks*
 * Minimize the scope of local variables
 * Explain yourself in code - Comments
 * Make sure the code formatting is applied
