@@ -4,12 +4,13 @@ The used comment pattern for each section is as follows:
 
     //------------------------ SECTION_NAME --------------------------
 
-Below are the names of all distinguished code sections in SAOS along with their descriptions:
+Names of all distinguished code sections in SAOS along with their descriptions:
 
-* `LOGIC` - public methods of a class that implement its main functions, e.g. Parser.parse(String) or Math.divide()
 * `GETTERS` - Java Beans getters 
-* `SETTERS` - Java Beans setters
+* `LOGIC` - public methods of a class that implement its intended functionalities, e.g. Parser.parse(String) or Math.divide(), Court.addDivision(Division).
 * `PRIVATE `- class and package private methods
+* `SETTERS` - Java Beans setters
 * `HashCode & Equals` - hashCode and equals methods
 * `toString` - toString method
 
+The order of sections in a class should be the same as on the list above.
