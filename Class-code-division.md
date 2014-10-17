@@ -1,7 +1,8 @@
 To improve the readability of classes we have decided to divide their code into logical sections. Each section has a relevant comment block on top of it.
 
 The used comment pattern for each section is as follows:
-//------------------------ SECTION_NAME --------------------------
+
+    //------------------------ SECTION_NAME --------------------------
 
 Below are the names of all distinguished code sections in SAOS along with their descriptions:
 
