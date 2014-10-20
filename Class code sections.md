@@ -14,4 +14,4 @@ Names of all distinguished code sections in SAOS along with their descriptions:
 * `HashCode & Equals` - hashCode and equals methods
 * `toString` - toString method
 
-The **order of sections in a class** should be the same as on the list above.
+The **order of the sections in a class** should be the same as on the list above.
