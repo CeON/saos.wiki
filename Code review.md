@@ -9,6 +9,7 @@ In short the process of code review is as following:
 1. Make your changes
 1. Commit your changes
 1. [Optionally, so the pull request will be more up-to-date] Clean up your history: **_git rebase master_**
+1. Run tests: _**gradle clean slowTest**_    and _**gradle clean test**_
 1. Push them: _**git push origin feature_branch_name**_
 1. Issue a pull request on github (master as the base branch, feature as the head branch)
 1. Wait for changes to be accepted. If you are asked to revise your changes, edit your branch and push the changes.
