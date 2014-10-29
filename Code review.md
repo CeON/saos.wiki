@@ -16,6 +16,7 @@ In short the process of code review is as following:
 1. Clean up your history: **_git rebase master_**
 1. Merge the feature branch into master: _**git checkout master**_ and then _**git merge feature_branch_name**_ (or **git merge --squash feature_branch_name**)
 1. Pull the changes from origin: _**git pull --rebase origin**_ (or git fetch origin and git rebase origin/master)
+1. Run tests after rebase:  _**gradlew clean test**_ and _**gradlew clean slowTest**_
 1. Push the changes to the master branch: _**git push origin master**_
 1. Delete the feature branch: _**git branch -D feature_branch_name**_ and then _**git push origin :feature_branch_name**_
 1. [Optionally] Delete references to remote branches that do not exist in the repository anymore: _git remote prune origin_
