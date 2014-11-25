@@ -1,1 +1,1 @@
-[[images/TestSpringConfigs.jpg]]
+[[image/TestSpringConfigs.jpg]]
