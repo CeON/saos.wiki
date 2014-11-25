@@ -1,1 +1,1 @@
-![](TestSpringConfigs.jpg)
+![](images/TestSpringConfigs.jpg)
