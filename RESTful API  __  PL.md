@@ -142,7 +142,15 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
     "links": [
         {
             "rel": "self",
+            "href": "http://localhost/api/search/judgments?pageSize=2&pageNumber=1&sortingField=DATABASE_ID&sortingDirection=ASC"
+        },
+        {
+            "rel": "prev",
             "href": "http://localhost/api/search/judgments?pageSize=2&pageNumber=0&sortingField=DATABASE_ID&sortingDirection=ASC"
+        },
+        {
+            "rel": "next",
+            "href": "http://localhost/api/search/judgments?pageSize=2&pageNumber=2&sortingField=DATABASE_ID&sortingDirection=ASC"
         }
     ],
     "items": [
