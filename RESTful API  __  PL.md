@@ -115,6 +115,22 @@ judgeName | String |
 caseNumber | String |
 courtType | String | Określa typ orzeczenia; dozwolone wartości: "COMMON", "SUPREME", "ADMINISTRATIVE"
 ccCourtType | String | Określa typ sądu powszechnego; dozwolone wartości: "APPEAL", "REGIONAL","DISTRICT"
+ccCourtId | Integer |
+ccCourtCode | String |
+ccCourtName | String |
+ccDivisionId | Integer |
+ccDivisionCode | String |
+ccDivisionName | String |
+scPersonnelType | String | Dozwolone wartości: "ONE_PERSON", "THREE_PERSON", "FIVE_PERSON", "SEVEN_PERSON", "ALL_COURT", "ALL_CHAMBER", "JOINED_CHAMBERS"
+scChamberId | Integer |
+scChamberName | String |
+scDivisionId | Integer |
+scDivisionName | String |
+judgmentTypes | String | Dozwolone wartości: "DECISION", "RESOLUTION", "SENTENCE", "REGULATION","REASONS"
+keywords | Array[String] | Lista słów kluczowych
+judgmentDateFrom | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia od której wyświetlać dane 
+judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do której wyświetlać dane
+
 
 ### Przykład
 
