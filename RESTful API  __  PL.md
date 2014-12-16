@@ -477,9 +477,7 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
                 }
             ]
         },
-
            ...
-
     ],
     "queryTemplate": {
         "pageSize": {
