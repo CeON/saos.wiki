@@ -369,5 +369,68 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
 ### Przykład
 
 #### Zapytanie
-`GET http://localhost/api/dump`
+`GET http://localhost/api/dump/courts`
 #### Odpowiedź
+```
+{
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://localhost/api/dump/courts?pageSize=20&pageNumber=0"
+        },
+        {
+            "rel": "next",
+            "href": "http://localhost/api/dump/courts?pageSize=20&pageNumber=1"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "name": "Sad Rejonowy we Wroclawiu",
+            "type": "REGIONAL",
+            "code": "15500000",
+            "parentCourt": {
+                "id": 2
+            },
+            "divisions": [
+                {
+                    "id": 1,
+                    "name": "I Wydzial Cywilny",
+                    "code": "0000503",
+                    "type": "Cywilny"
+                },
+                {
+                    "id": 2,
+                    "name": "II Wydzial Karny",
+                    "code": "0000604",
+                    "type": "Karny"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Sad Apelacyjny we Wroclawiu",
+            "type": "APPEAL",
+            "code": "16660000",
+            "parentCourt": null,
+            "divisions": []
+        },
+     
+         ...
+
+    ],
+    "queryTemplate": {
+        "pageSize": {
+            "value": 20,
+            "description": "Represents maximum number of items on the page",
+            "allowedValues": "Any positive integer"
+        },
+        "pageNumber": {
+            "value": 0,
+            "description": "Represents current page number",
+            "allowedValues": "Not negative integer"
+        }
+    },
+    "info": null
+}
+```
