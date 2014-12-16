@@ -357,3 +357,17 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
     }
 }
 ```
+-------------------
+## Serwis pobierania danych o sądach powszechnych
+
+### Parametry
+Nazwa parametru	| Typ wartości	| Opis
+--------------- |--------------- | ------
+pageNumber | Nieujemna liczba całkowita | Określa numer strony
+pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
+
+### Przykład
+
+#### Zapytanie
+`GET http://localhost/api/dump`
+#### Odpowiedź
