@@ -359,6 +359,9 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
 ```
 -------------------
 ## Serwis pobierania danych o sądach powszechnych
+ HTTP request	| Opis 
+--- | ---
+ GET api/dump/courts| Umożliwia pobieranie danych o sądach powszechnych
 
 ### Parametry
 Nazwa parametru	| Typ wartości	| Opis
