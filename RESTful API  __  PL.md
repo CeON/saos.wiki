@@ -94,3 +94,18 @@ brak
     ]
 }
 ```
+------------------------
+## Serwis wyszukiwań orzeczeń
+
+ HTTP request	| Opis 
+--- | ---
+ GET api/search/judgments| Umożliwia wyszukiwanie orzeczeń zgodnie z zadanymi kryteriami
+
+### Parametry
+brak
+
+### Przykład
+
+#### Zapytanie
+`GET http://localhost/api/search/judgments`
+#### Odpowiedź
