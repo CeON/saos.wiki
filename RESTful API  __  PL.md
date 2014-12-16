@@ -454,6 +454,7 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
 #### Zapytanie
 `GET http://localhost/api/dump/scChambers`
 #### Odpowiedź
+```
 {
     "links": [
         {
@@ -477,7 +478,9 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
                 }
             ]
         },
+
            ...
+
     ],
     "queryTemplate": {
         "pageSize": {
@@ -493,3 +496,4 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
     },
     "info": null
 }
+```
