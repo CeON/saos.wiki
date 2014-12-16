@@ -135,5 +135,5 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
 ### Przykład
 
 #### Zapytanie
-`GET http://localhost/api/search/judgments`
+`GET http://localhost/api/search/judgments?pageSize=2&pageNumber=1&sortingField=DATABASE_ID&sortingDirection=ASC`
 #### Odpowiedź
