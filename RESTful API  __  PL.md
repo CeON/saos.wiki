@@ -497,3 +497,235 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
     "info": null
 }
 ```
+--------------
+## Serwis pobierania danych o orzeczeniach
+ HTTP request	| Opis 
+--- | ---
+ GET api/dump/judgments| Umożliwia pobieranie danych o orzeczeniach
+
+### Parametry
+Nazwa parametru	| Typ wartości	| Opis
+--------------- |--------------- | ------
+pageNumber | Nieujemna liczba całkowita | Określa numer strony
+pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
+judgmentDateFrom | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia od której wyświetlać dane 
+judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do której wyświetlać dane
+sinceModificationDate | Data postaci 'yyyy-MM-dd'T'HH:mm:ss.SSS' | Umożliwia pobieranie danych zmodyfikowanych po ustalonej dacie
+
+### Przykład
+
+#### Zapytanie
+`GET http://localhost/api/dump/judgments?pageSize=11&pageNumber=5&judgmentStartDate=1999-11-10&judgmentEndDate=2020-10-25&sinceModificationDate=2000-11-25T13:55:18.769`
+#### Odpowiedź
+```
+{
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://localhost/api/dump/judgments?pageSize=11&pageNumber=5&judgmentStartDate=1999-11-10&judgmentEndDate=2020-10-25&sinceModificationDate=2000-11-25T13:55:18.769"
+        },
+        {
+            "rel": "prev",
+            "href": "http://localhost/api/dump/judgments?pageSize=11&pageNumber=4&judgmentStartDate=1999-11-10&judgmentEndDate=2020-10-25&sinceModificationDate=2000-11-25T13:55:18.769"
+        },
+        {
+            "rel": "next",
+            "href": "http://localhost/api/dump/judgments?pageSize=11&pageNumber=6&judgmentStartDate=1999-11-10&judgmentEndDate=2020-10-25&sinceModificationDate=2000-11-25T13:55:18.769"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "courtType": "COMMON",
+            "courtCases": [
+                {
+                    "caseNumber": "00112233"
+                }
+            ],
+            "judgmentType": "SENTENCE",
+            "judges": [
+                {
+                    "name": "Ewa Sniegocka",
+                    "function": "CC first function",
+                    "specialRoles": [
+                        "PRESIDING_JUDGE"
+                    ]
+                },
+                {
+                    "name": "Irena Piotrowska",
+                    "function": null,
+                    "specialRoles": []
+                },
+                {
+                    "name": "Ewa Zalewska",
+                    "function": null,
+                    "specialRoles": []
+                }
+            ],
+            "source": {
+                "code": "COMMON_COURT",
+                "judgmentUrl": "http://orzeczenia.ms.gov.pl/ncourt-api/judgement/details?id=155515000001003_II_Cz_000561_2014_Uz_2014-04-28_001",
+                "judgmentId": "155515000001003_II_Cz_000561_2014_Uz_2014-04-28_001",
+                "publisher": "Grazyna Magryta-Golaszewska",
+                "reviser": "Mariola Baran",
+                "publicationDate": "2377-03-07"
+            },
+            "courtReporters": [
+                "Adam Nowak",
+                "Jan Kowalski"
+            ],
+            "decision": "oddala apelacje",
+            "summary": "CC Apelacja jest bezzasadna",
+            "textContent": "CC some text content",
+            "legalBases": [
+                "art. 88 ust. 1 ustawy z dnia 26 stycznia 1982 r. Karta Nauczyciela",
+                "art. 30 i art. 17 ustawy z dn. 16.07.2004r. Prawo telekomunikacyjne"
+            ],
+            "referencedRegulations": [
+                {
+                    "journalTitle": "Ustawa z dnia 14 czerwca 1960 r. - Kodeks postepowania administracyjnego (Dz. U. z 1960 r. Nr 30, poz. 168)",
+                    "journalNo": 30,
+                    "journalYear": 1960,
+                    "journalEntry": 168,
+                    "text": "some first referenced regulation text"
+                },
+                {
+                    "journalTitle": "Ustawa z dnia 17 listopada 1964 r. - Kodeks postepowania cywilnego (Dz. U. z 1964 r. Nr 43, poz. 296)",
+                    "journalNo": 43,
+                    "journalYear": 1964,
+                    "journalEntry": 296,
+                    "text": "some second referenced regulation text"
+                },
+                {
+                    "journalTitle": "Ustawa z dnia 30 sierpnia 2002 r. - Prawo o postepowaniu przed sadami administracyjnymi (Dz. U. z 2002 r. Nr 153, poz. 1270)",
+                    "journalNo": 153,
+                    "journalYear": 2002,
+                    "journalEntry": 1270,
+                    "text": "CC some third referenced regulation text"
+                }
+            ],
+            "keywords": [
+                "konsument",
+                "klauzule niedozwolone"
+            ],
+            "division": {
+                "id": 1
+            },
+            "judgmentDate": "2011-12-14"
+        },
+        {
+            "id": 2,
+            "courtType": "SUPREME",
+            "courtCases": [
+                {
+                    "caseNumber": "00223344"
+                }
+            ],
+            "judgmentType": "REASONS",
+            "judges": [
+                {
+                    "name": "Katarzyna Zima",
+                    "function": "SC first function",
+                    "specialRoles": [
+                        "PRESIDING_JUDGE"
+                    ]
+                },
+                {
+                    "name": "Urszula Zawadzka",
+                    "function": null,
+                    "specialRoles": [
+                        "REASONS_FOR_JUDGMENT_AUTHOR"
+                    ]
+                }
+            ],
+            "source": {
+                "code": "SUPREME_COURT",
+                "judgmentUrl": "http://orzeczenia.ms.gov.pl/ncourt-api/judgement/details?id=155515000001003_II_Cz_000561_2014_Uz_2014-04-29_002",
+                "judgmentId": "155515000001003_III_Cz_000561_2014_Uz_2014-04-29_002",
+                "publisher": "Anna Wesolowska",
+                "reviser": "Agnieszka Nowacka",
+                "publicationDate": "2377-03-07"
+            },
+            "courtReporters": [
+                "Ewa Wesolowska",
+                "Dominik Wesolowski"
+            ],
+            "decision": "przyjeto apelacje",
+            "summary": "SC Apelacja jest zasadna",
+            "textContent": "SC some text content",
+            "legalBases": [
+                "art. 5 ust. 2 ustawy z dnia 22 listopada 2013 r. o zmianie ustawy o systemie informacji oswiatowej",
+                "art. 3 i art. 12 ustawa z dnia 18 sierpnia 2011 r. o bezpieczenstwie morskim"
+            ],
+            "referencedRegulations": [
+                {
+                    "journalTitle": "first sc Ustawa z dnia 14 czerwca 1960 r. - Kodeks postepowania administracyjnego (Dz. U. z 1960 r. Nr 30, poz. 168)",
+                    "journalNo": 21,
+                    "journalYear": 1981,
+                    "journalEntry": 111,
+                    "text": "SC some first referenced regulation text"
+                },
+                {
+                    "journalTitle": "second sc Ustawa z dnia 17 listopada 1964 r. - Kodeks postepowania cywilnego (Dz. U. z 1964 r. Nr 43, poz. 296)",
+                    "journalNo": 45,
+                    "journalYear": 1975,
+                    "journalEntry": 355,
+                    "text": "SC some second referenced regulation text"
+                },
+                {
+                    "journalTitle": "third sc Ustawa z dnia 30 sierpnia 2002 r. - Prawo o postepowaniu przed sadami administracyjnymi (Dz. U. z 2002 r. Nr 153, poz. 1270)",
+                    "journalNo": 133,
+                    "journalYear": 2033,
+                    "journalEntry": 1233,
+                    "text": "SS some third referenced regulation text"
+                }
+            ],
+            "keywords": [],
+            "personnelType": "FIVE_PERSON",
+            "form": {
+                "name": "postanowienie SC SN"
+            },
+            "division": {
+                "id": 1
+            },
+            "chambers": [
+                {
+                    "id": 1
+                }
+            ],
+            "judgmentDate": "2012-11-11"
+        }
+
+             ...
+
+    ],
+    "queryTemplate": {
+        "pageNumber": {
+            "value": 5,
+            "description": "Represents current page number",
+            "allowedValues": "Not negative integer"
+        },
+        "pageSize": {
+            "value": 11,
+            "description": "Represents maximum number of items on the page",
+            "allowedValues": "Any positive integer"
+        },
+        "judgmentStartDate": {
+            "value": "1999-11-10",
+            "description": "Represents the earliest allowed judgment's date on the list of items",
+            "allowedValues": "Date in format : 'yyyy-MM-dd'"
+        },
+        "judgmentEndDate": {
+            "value": "2020-10-25",
+            "description": "Represents the latest of allowed judgment's date on the list of items",
+            "allowedValues": "Date in format : 'yyyy-MM-dd'"
+        },
+        "sinceModificationDate": {
+            "value": "2000-11-25T13:55:18.769",
+            "description": "Allows you to select judgments which were modified later than the specified dateTime",
+            "allowedValues": "DateTime in format : yyyy-MM-dd'T'HH:mm:ss.SSS"
+        }
+    },
+    "info": null
+}
+```
