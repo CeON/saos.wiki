@@ -71,7 +71,7 @@ brak
 ### Przykład
 
 #### Zapytanie
-`GET http://localhost/api/search`
+`GET http://localhost/api/dump`
 #### Odpowiedź
 ```
 {
