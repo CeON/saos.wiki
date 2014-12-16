@@ -104,7 +104,7 @@ brak
 ### Parametry
 Nazwa parametru	| Typ wartości	| Opis
 --------------- |--------------- | ------
-pageNumber | Nieujemna liczba całkowita | Określa number strony
+pageNumber | Nieujemna liczba całkowita | Określa numer strony
 pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
 sortingField | String | Nazwa pola względem którego należy posortować wyniki; dozwolone wartości: "DATABASE_ID", "JUDGMENT_DATE", "CASE_NUMBER", "CC_COURT_TYPE", "CC_COURT_ID", "CC_COURT_CODE", "CC_COURT_NAME", "CC_COURT_DIVISION_ID", "CC_COURT_DIVISION_CODE", "CC_COURT_DIVISION_NAME", "SC_JUDGMENT_FORM", "SC_PERSONNEL_TYPE", "SC_COURT_DIVISION_ID", "SC_COURT_DIVISION_NAME", "SC_COURT_DIVISIONS_CHAMBER_ID", "SC_COURT_DIVISIONS_CHAMBER_NAME"   
 sortingDirection | String | Określa kierunek sortowania; dozwolone wartości: "ASC", "DESC"
@@ -244,7 +244,7 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
     ],
     "queryTemplate": {
         "pageNumber": {
-            "value": 0,
+            "value": 1,
             "description": "Represents current page number",
             "allowedValues": "Not negative integer"
         },
