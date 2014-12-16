@@ -113,6 +113,8 @@ legalBase | String |
 referencedRegulation | String | 
 judgeName | String | 
 caseNumber | String |
+courtType | String | Określa typ orzeczenia; dozwolone wartości: "COMMON", "SUPREME", "ADMINISTRATIVE"
+ccCourtType | String | Określa typ sądu powszechnego; dozwolone wartości: "APPEAL", "REGIONAL","DISTRICT"
 
 ### Przykład
 
