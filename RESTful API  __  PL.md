@@ -137,3 +137,215 @@ judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do które
 #### Zapytanie
 `GET http://localhost/api/search/judgments?pageSize=2&pageNumber=1&sortingField=DATABASE_ID&sortingDirection=ASC`
 #### Odpowiedź
+```
+{
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://localhost/api/search/judgments?pageSize=2&pageNumber=0&sortingField=DATABASE_ID&sortingDirection=ASC"
+        }
+    ],
+    "items": [
+        {
+            "href": "http://localhost/api/judgments/1",
+            "courtCases": [
+                {
+                    "caseNumber": "00112233"
+                }
+            ],
+            "judgmentType": "SENTENCE",
+            "judges": [
+                {
+                    "name": "Ewa Sniegocka",
+                    "function": null,
+                    "specialRoles": [
+                        "PRESIDING_JUDGE"
+                    ]
+                },
+                {
+                    "name": "Irena Piotrowska",
+                    "function": null,
+                    "specialRoles": []
+                },
+                {
+                    "name": "Ewa Zalewska",
+                    "function": null,
+                    "specialRoles": []
+                }
+            ],
+            "textContent": "CC some text content",
+            "keywords": [
+                "konsument",
+                "klauzule niedozwolone"
+            ],
+            "division": {
+                "href": "http://localhost/api/divisions/11",
+                "id": 1,
+                "name": "I Wydzial Cywilny",
+                "code": "0000503",
+                "court": {
+                    "href": "http://localhost/api/courts/1",
+                    "id": 1,
+                    "code": "15500000",
+                    "name": "Sad Rejonowy we Wroclawiu"
+                }
+            },
+            "judgmentDate": "2011-12-14"
+        },
+        {
+            "href": "http://localhost/api/judgments/21",
+            "courtCases": [
+                {
+                    "caseNumber": "00223344"
+                }
+            ],
+            "judgmentType": "REASONS",
+            "judges": [
+                {
+                    "name": "Katarzyna Zima",
+                    "function": null,
+                    "specialRoles": [
+                        "PRESIDING_JUDGE"
+                    ]
+                },
+                {
+                    "name": "Urszula Zawadzka",
+                    "function": null,
+                    "specialRoles": [
+                        "REASONS_FOR_JUDGMENT_AUTHOR"
+                    ]
+                }
+            ],
+            "textContent": "SC some text content",
+            "keywords": [],
+            "personnelType": "FIVE_PERSON",
+            "division": {
+                "href": "http://localhost/api/scDivisions/1",
+                "id": 1,
+                "name": "Wydzial karny I",
+                "chambers": [
+                    {
+                        "href": "http://localhost/api/scChambers/1",
+                        "id": 1,
+                        "name": "Izba Cywilna"
+                    }
+                ]
+            },
+            "judgmentDate": "2012-11-11"
+        }
+    ],
+    "queryTemplate": {
+        "pageNumber": {
+            "value": 0,
+            "description": "Represents current page number",
+            "allowedValues": "Not negative integer"
+        },
+        "pageSize": {
+            "value": 2,
+            "description": "Represents maximum number of items on the page",
+            "allowedValues": "Any positive integer"
+        },
+        "sortingField": {
+            "value": "DATABASE_ID",
+            "description": "Represents the field by which you want to sort a list of items",
+            "allowedValues": [
+                "DATABASE_ID",
+                "JUDGMENT_DATE",
+                "CASE_NUMBER",
+                "CC_COURT_TYPE",
+                "CC_COURT_ID",
+                "CC_COURT_CODE",
+                "CC_COURT_NAME",
+                "CC_COURT_DIVISION_ID",
+                "CC_COURT_DIVISION_CODE",
+                "CC_COURT_DIVISION_NAME",
+                "SC_JUDGMENT_FORM",
+                "SC_PERSONNEL_TYPE",
+                "SC_COURT_DIVISION_ID",
+                "SC_COURT_DIVISION_NAME",
+                "SC_COURT_DIVISIONS_CHAMBER_ID",
+                "SC_COURT_DIVISIONS_CHAMBER_NAME"
+            ]
+        },
+        "sortingDirection": {
+            "value": "ASC",
+            "description": "Represents the direction in which to sort a list of items",
+            "allowedValues": [
+                "ASC",
+                "DESC"
+            ]
+        },
+        "all": null,
+        "legalBase": null,
+        "referencedRegulation": null,
+        "judgeName": null,
+        "caseNumber": null,
+        "courtType": {
+            "value": null,
+            "description": "Represents judgment's court type",
+            "allowedValues": [
+                "COMMON",
+                "SUPREME",
+                "ADMINISTRATIVE"
+            ]
+        },
+        "ccCourtType": {
+            "value": null,
+            "description": "Represents common court type",
+            "allowedValues": [
+                "APPEAL",
+                "REGIONAL",
+                "DISTRICT"
+            ]
+        },
+        "ccCourtId": null,
+        "ccCourtCode": null,
+        "ccCourtName": null,
+        "ccDivisionId": null,
+        "ccDivisionCode": null,
+        "ccDivisionName": null,
+        "scPersonnelType": {
+            "value": null,
+            "description": "Represents supreme court judgment's personnel type",
+            "allowedValues": [
+                "ONE_PERSON",
+                "THREE_PERSON",
+                "FIVE_PERSON",
+                "SEVEN_PERSON",
+                "ALL_COURT",
+                "ALL_CHAMBER",
+                "JOINED_CHAMBERS"
+            ]
+        },
+        "scChamberId": null,
+        "scChamberName": null,
+        "scDivisionId": null,
+        "scDivisionName": null,
+        "judgmentTypes": {
+            "value": [],
+            "description": "Represents list of judgments types",
+            "allowedValues": [
+                "DECISION",
+                "RESOLUTION",
+                "SENTENCE",
+                "REGULATION",
+                "REASONS"
+            ]
+        },
+        "keywords": [],
+        "judgmentDateFrom": {
+            "value": "",
+            "description": "Represents the earliest allowed judgment's date on the list of items",
+            "allowedValues": "Date in format : 'yyyy-MM-dd'"
+        },
+        "judgmentDateTo": {
+            "value": "",
+            "description": "Represents the latest of allowed judgment's date on the list of items",
+            "allowedValues": "Date in format : 'yyyy-MM-dd'"
+        }
+    },
+    "info": {
+        "totalResults": 234
+    }
+}
+```
