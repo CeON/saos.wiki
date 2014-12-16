@@ -437,3 +437,61 @@ pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
     "info": null
 }
 ```
+-----------------------
+## Serwis pobierania danych o izbach sądu najwyższego
+ HTTP request	| Opis 
+--- | ---
+ GET api/dump/scChambers| Umożliwia pobieranie danych o izbach sądu najwyższego
+
+### Parametry
+Nazwa parametru	| Typ wartości	| Opis
+--------------- |--------------- | ------
+pageNumber | Nieujemna liczba całkowita | Określa numer strony
+pageSize | Dodatnia liczba całkowita | Określa ilość elementów na stronie
+
+### Przykład
+
+#### Zapytanie
+`GET http://localhost/api/dump/scChambers`
+#### Odpowiedź
+{
+    "links": [
+        {
+            "rel": "self",
+            "href": "http://localhost/api/dump/scChambers?pageSize=20&pageNumber=0"
+        },
+        {
+            "rel": "next",
+            "href": "http://localhost/api/dump/scChambers?pageSize=20&pageNumber=1"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "name": "Izba Cywilna",
+            "divisions": [
+                {
+                    "id": 1,
+                    "name": "Wydzial karny I",
+                    "fullName": "Wydzial karny I pelna nazwa"
+                }
+            ]
+        },
+
+           ...
+
+    ],
+    "queryTemplate": {
+        "pageSize": {
+            "value": 20,
+            "description": "Represents maximum number of items on the page",
+            "allowedValues": "Any positive integer"
+        },
+        "pageNumber": {
+            "value": 0,
+            "description": "Represents current page number",
+            "allowedValues": "Not negative integer"
+        }
+    },
+    "info": null
+}
