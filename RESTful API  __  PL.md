@@ -57,3 +57,40 @@ brak
     ]
 }
 ```
+------------
+## Punkt wejścia *serwisu pobierania danych*
+
+
+ HTTP request	| Opis 
+--- | ---
+ GET api/dump	| Wypisuje linki do *serwisu pobierania danych o sądach powszechnych, izbach sądu najwyższego, orzeczeniach*
+
+### Parametry
+brak
+
+### Przykład
+
+#### Zapytanie
+`GET http://localhost/api/search`
+#### Odpowiedź
+```
+{
+    "links": [
+        {
+            "rel": "courts",
+            "href": "http://localhost/api/dump/courts",
+            "description": "Allows dump courts"
+        },
+        {
+            "rel": "judgments",
+            "href": "http://localhost/api/dump/judgments",
+            "description": "Allows dump judgments"
+        },
+        {
+            "rel": "scChambers",
+            "href": "http://localhost/api/dump/scChambers",
+            "description": "Allows dump supreme court chambers"
+        }
+    ]
+}
+```
