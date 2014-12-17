@@ -729,3 +729,30 @@ sinceModificationDate | Data postaci 'yyyy-MM-dd'T'HH:mm:ss.SSS' | Umożliwia po
     "info": null
 }
 ```
+----------------
+## Opis błędów
+
+Jeśli server nie będzie umiał obsłużyć naszego zapytania, dostaniemy informację zwrotną o błędzie
+
+#### Zapytanie
+`GET http://localhost/api/dump/courts?some_incorrect_parameter_name=xyz`
+#### Odpowiedź
+`HTTP/1.1 400 Bad Request`
+```
+{
+    "error": {
+        "httpStatus": "400",
+        "name": "WRONG REQUEST PARAMETER",
+        "propertyName": "some_incorrect_parameter_name",
+        "message": "parameter 'some_incorrect_parameter_name' :  name is incorrect",
+        "moreInfo": "http://localhost/docsApi/WRONG_REQUEST_PARAMETER_ERROR"
+    }
+}
+```
+#### Informacje o błędzie są zawarte w obiekcie "error"
+
+* httpStatus - jest to powtórzenie wartości kodu odpowiedzi błędu HTTP zapisanej jako string 
+* name - nazwa błędu
+* propertyName - nazwa parametru, który spowodował błąd
+* message - informacja tekstowa o błędzie
+* moreInfo - zawiera informacje pomocne przy badaniu przyczyny błędu
