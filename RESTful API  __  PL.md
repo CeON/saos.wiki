@@ -756,3 +756,8 @@ Jeśli server nie będzie umiał obsłużyć naszego zapytania, dostaniemy infor
 * propertyName - nazwa parametru, który spowodował błąd
 * message - informacja tekstowa o błędzie
 * moreInfo - zawiera informacje pomocne przy badaniu przyczyny błędu
+
+#### Odpowiedzi od serwera mogą zawierać reprezentacje następujących błędów:
+* Zapytanie zawierało błąd : 400 Bad Request
+* Serwer nie może odnaleźć zasobu : 404 Not Found
+* Wewnętrzny błąd serwera : 500 Internal Server Error
