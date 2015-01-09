@@ -3,6 +3,6 @@ Welcome to the saos wiki!
 
 ***
 
-[Issue labels - description](Issue labels)
+[Team work rules](Team work rules)
 
-[Implemented solutions](Implemented solutions)
+[Technical solutions](Technical solutions)
