@@ -12,7 +12,8 @@ The tables below list all the corrections that are made to the data from specifi
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
 Judge            | NAME               | UPDATE    |
-Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique in a judgment</sup>
+Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique in a judgment</sup>  
+
 
 
 
@@ -21,11 +22,8 @@ Judge            |                    | DELETE    | <sup>if a judge's name is em
 
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
-Judgment         | JUDGMENT_TYPE      | UPDATE    |
-
-
-
-
+Judgment         | JUDGMENT_TYPE      | UPDATE    |  
+  
 
 ## Specific for Supreme Court
 
