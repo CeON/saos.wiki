@@ -1,3 +1,3 @@
-* [Coding practices]
-    1. [Code Review] 
+* [Coding Practices] (Coding Practices)
+    1. [Code Review] (Code Review)
 
