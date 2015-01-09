@@ -5,5 +5,6 @@
 * [Technical solutions] (Technical solutions)
   1. [Coping with Lazy Initialization] (Coping with Lazy Initialization)
   1. [Integration test configurations] (Integration test configurations)
+* [RESTful API] (RESTful API)
   
 
