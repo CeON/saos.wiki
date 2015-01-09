@@ -6,11 +6,16 @@ The tables below list all the corrections that are made to the specific imported
 
 Data Source: Common Court
 
+dsdsd|sdsdsds
+-----|-------
+sdsds|sddsdd
+
 
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------------------------
 Judgment         | JUDGMENT_TYPE      | UPDATE    |
 Judge            | NAME               | UPDATE    |
-Judge            |                    | DELETE    | if a judge's name is empty or has only non-aphabetical 
+Judge            |                    | DELETE    | if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment
+ 
 
 
