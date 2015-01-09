@@ -6,6 +6,6 @@
   1. [Coping with Lazy Initialization] (Coping with Lazy Initialization)
   1. [Integration test configurations] (Integration test configurations)
 * [RESTful API] (RESTful API)
-  1. [RESTful API (PL)] (RESTful API (PL))
+  1. [RESTful-API--(PL)] (RESTful API (PL))
   
 
