@@ -7,7 +7,7 @@ The tables below list all the corrections that are made to the data from specifi
 
 ***
 
-**All sources**
+## All sources
 
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
@@ -18,7 +18,7 @@ Judge            |                    | DELETE    | <sup>if a judge's name is em
 ***
 
 
-**Specific for Common Court**
+## Specific for Common Court
 
 
 Corrected object | Corrected property | Operation | Notes
@@ -30,7 +30,7 @@ Judgment         | JUDGMENT_TYPE      | UPDATE    |
 
 
 
-**Specific for Supreme Court**
+## Specific for Supreme Court
 
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
