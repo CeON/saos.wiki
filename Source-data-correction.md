@@ -2,3 +2,15 @@ During the import of judgments from external sources, SAOS tries to correct obvi
 
 Any correction made by the import process is saved in the SAOS database so it can be reported or shown to the user.
 
+The tables below list all the corrections that are made to the specific imported data.
+
+Data Source: Common Court
+
+Corrected object | Corrected property | Operation | Notes
+--------------------------------------------------------------------
+Judgment         | JUDGMENT_TYPE      | UPDATE    |
+Judge            | NAME               | UPDATE    |
+Judge            |                    | DELETE    | if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment
+
+
+
