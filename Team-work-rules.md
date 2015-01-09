@@ -1,4 +1,4 @@
-Some team work rules:
+Our team work rules:
 
  * [Issue labels] (Issue Labels)
  * [Code review] (Code review)
