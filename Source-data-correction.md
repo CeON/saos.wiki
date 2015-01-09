@@ -13,12 +13,14 @@ Judge            | NAME               | UPDATE    |
 Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique in a judgment</sup>
 
 
+
 **Specific for Common Court**
 
 
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
 Judgment         | JUDGMENT_TYPE      | UPDATE    |
+
 
 
 
