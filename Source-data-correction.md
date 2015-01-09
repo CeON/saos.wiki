@@ -5,6 +5,13 @@ Any correction made by the import process is saved in the SAOS database so it ca
 The tables below list all the corrections that are made to the data from specific sources.
 
 
+** All sources ***
+
+Corrected object | Corrected property | Operation | Notes
+-----------------|--------------------|-----------|-----------------
+Judge            | NAME               | UPDATE    |
+Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique in a judgment</sup>
+
 
 **Common Court**
 
@@ -12,7 +19,15 @@ The tables below list all the corrections that are made to the data from specifi
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
 Judgment         | JUDGMENT_TYPE      | UPDATE    |
-Judge            | NAME               | UPDATE    |
-Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment</sup>
+
+
+
+**Supreme Court**
+<sup>
+Corrected object | Corrected property | Operation | Notes
+-----------------|--------------------|-----------|-----------------
+Judgment         | JUDGMENT_TYPE      | UPDATE    |
+</sup>
+
  
 
