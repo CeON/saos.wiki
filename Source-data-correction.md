@@ -13,6 +13,6 @@ Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
 Judgment         | JUDGMENT_TYPE      | UPDATE    |
 Judge            | NAME               | UPDATE    |
-Judge            |                    | DELETE    | if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment
+Judge            |                    | DELETE    | <sup>if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment</sup>
  
 
