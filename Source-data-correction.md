@@ -8,12 +8,12 @@ The tables below list all the corrections that are made to the data from specifi
 
 **Common Court**
 
-
+<small>
 Corrected object | Corrected property | Operation | Notes
 -----------------|--------------------|-----------|-----------------
 Judgment         | JUDGMENT_TYPE      | UPDATE    |
 Judge            | NAME               | UPDATE    |
 Judge            |                    | DELETE    | if a judge's name is empty or has only non-aphabetical characters or is non-unique for the given judgment
  
-
+</small>
 
