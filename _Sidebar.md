@@ -7,6 +7,6 @@
   1. [Integration test configurations] (Integration test configurations)
 * [RESTful API] (RESTful API)
   1. [RESTful API (PL)] (RESTful-API--(PL))
-* [Source data correction] (Source data correction)
+* [Import data correction] (Import data correction)
   
 
