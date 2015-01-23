@@ -21,7 +21,9 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 ## Request body 
 
 
-<code>{"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue}</code>
+<code>[{"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue},
+       ...,
+       {"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue}]</code>
 
 * judgmentId: id of the judgment the tag is related to
 * tagType: type of the tag, e.g. REFERENCED_CASE_NUMBERS
