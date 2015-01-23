@@ -29,13 +29,9 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 
 <code>
 {
-
 "status":"statusValue",
-
 "message":"messageValue",
-
 "details":"detailsValue"
-
 }
 </code>
 
