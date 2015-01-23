@@ -22,18 +22,36 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 # Response
 
 ## Possible response headers
-; Http status codes
-: 200 OK
-: 400 Bad request (gdy np. format thesisMetadata.xml niepoprawny)
-: 401 Unauthorized (gdy np. błędne hasło)
-: 403 Forbidden (gdy dana zautentykowana instytucja nie ma uprawnień do deponowania prac instytucji przypisanej do pracy)
-: 404 Not found (gdy np. nie znaleziono instytucji o podanym w adresie url kodzie) 
 
-; ContentType
-: application/json
+* ContentType: `application/json`
+
 ## Response body
 
-Possible messages:
+<code>
+{
+
+"status":"statusValue",
+
+"message":"messageValue",
+
+"details":"detailsValue"
+
+}
+</code>
+
+* statusValue: OK or ERROR
+* messageValue: message text
+* detailsValue: message details text
+
+Examples:
+
+<code>
+{"status":"OK","message":"Enrichment tags successfully uploaded","details":""}
+</code>
+
+<code>
+{"status":"ERROR","message":"empty enrichment tag data","details":"empty enrichment tag data:no data received, null input stream"}
+</code>
 
 # Tests #
-You can easily test the service by using a specialized software, e.g. SoapUI.
+You can easily test the service by using a specialized software, e.g. [SoapUI] (http://www.soapui.org/)
