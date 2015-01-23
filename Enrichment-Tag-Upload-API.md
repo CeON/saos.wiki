@@ -10,7 +10,7 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 
 * Action/ Http method: <code>PUT</code>
 
-* Content-Type: application/json
+* Content-Type: `application/json`
 
 * Authentication - [Http Basic] (http://en.wikipedia.org/wiki/Basic_access_authentication)
 
@@ -22,7 +22,7 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 # Response
 
 ## Possible response headers
-; Kody odpowiedzi (Http status code)
+; Http status codes
 : 200 OK
 : 400 Bad request (gdy np. format thesisMetadata.xml niepoprawny)
 : 401 Unauthorized (gdy np. błędne hasło)
