@@ -21,9 +21,12 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 ## Request body 
 
 
-<code>[{"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue},
+ 
+       [{"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue},
+
        ...,
-       {"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue}]</code>
+
+       {"judgmentId": "judgmentId", "tagType":"tagType", "value":jsonValue}]
 
 * judgmentId: id of the judgment the tag is related to
 * tagType: type of the tag, e.g. REFERENCED_CASE_NUMBERS
@@ -32,9 +35,10 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 Examples:
 
 <code>
-<code>{"judgmentId": "1234", "tagType":"REFERENCED_CASE_NUMBERS", "value":{caseNumbers:["12", "34", "56"]}}</code>
-
+[{"judgmentId": "1234", "tagType":"REFERENCED_CASE_NUMBERS", "value":{caseNumbers:["12", "34", "56"]}},
+{"judgmentId": "1234", "tagType":"SIMILAR_JUDGMENTS", "value":{judgmentIds:["12", "34", "56"]}}]
 </code>
+
 
 # Response
 
