@@ -5,17 +5,16 @@ SAOS exposes a REST API for uploading enrichment tags, i.e. additional data gene
 # Request 
 
 ## Access point, headers, authentication
-; Address
-: <pre>https://SERVER_PATH/CONTEXT_PATH/api/enrichment/tags</pre>
 
-; Action/ Http method
-: PUT
+* Address: <code>https://SERVER_PATH/CONTEXT_PATH/api/enrichment/tags</code>
 
-; Content-Type
-: application/json
+* Action/ Http method: <code>PUT</code>
 
-; Authentication - [http://en.wikipedia.org/wiki/Basic_access_authentication HTTP Basic]
-: One should sent a username - password pair in the Authorization http header. The pair should be encoded with base64 algorithm.
+* Content-Type: application/json
+
+* Authentication - [Http Basic] (http://en.wikipedia.org/wiki/Basic_access_authentication)
+
+ One should sent a username - password pair in the Authorization http header. The pair should be encoded with base64 algorithm.
 
 
 ## Request body 
