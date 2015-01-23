@@ -36,8 +36,9 @@ Examples:
 
 # Response
 
-## Possible response headers
+## Response headers
 
+* Status: 200/401/500 etc.
 * ContentType: `application/json`
 
 ## Response body
