@@ -50,13 +50,11 @@ An example:
 
 ## Response body
 
-<code>
-{
-"status":"statusValue",
-"message":"messageValue",
-"details":"detailsValue"
-}
-</code>
+    {
+     "status":"statusValue",
+     "message":"messageValue",
+     "details":"detailsValue"
+    }
 
 * statusValue: OK or ERROR
 * messageValue: message text
