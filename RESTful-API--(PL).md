@@ -132,6 +132,28 @@ judgmentDateFrom | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia od któ
 judgmentDateTo | Data postaci 'yyyy-MM-dd' | Określa datę orzeczenia do której wyświetlać dane
 
 
+### Język zapytań
+
+Wyszukiwanie po wybranych polach odbywa się za pomocą języka zapytań, który umożliwia stosowanie następujących operatorów:
+
++ **cudzysłów** (*"bardzo długie wyrażenie"*)
+    
+    Szukaj orzeczeń zawierających wyrażenie podane w cudzysłowach (z zachowaniem kolejności słów)
+
+
++ **minus** (*-słowo*)
+    
+    Szukaj orzeczeń, które nie zawierają słowa podanego za znakiem minusa.
+
+
++ **OR** (*pierwszy OR drugi*)
+
+    Szukaj orzeczeń, które zawierają słowo przed operatorem lub słowo za operatorem
+
+
+Powyższe operatory można dowolnie łączyć ze sobą
+
+
 ### Przykład
 
 #### Zapytanie
