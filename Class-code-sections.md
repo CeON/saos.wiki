@@ -14,6 +14,7 @@ Names of all distinguished code sections in SAOS along with their descriptions:
 * `SETTERS` - Java Beans setters
 * `HashCode & Equals` - hashCode and equals methods
 * `toString` - toString method
+* `INNER CLASSES` - inner classes
 
 
 The **order of the sections in a class** should be the same as on the list above.
