@@ -15,6 +15,7 @@ In short the process of code review is as following:
 1. Wait for changes to be accepted. If you are asked to revise your changes, edit your branch and push the changes.
 1. Clean up your history: **_git rebase master_**
 1. Merge the feature branch into master: _**git checkout master**_ and then _**git merge feature_branch_name**_ (or **git merge --squash feature_branch_name**)
+1. If merge was done with **--squash** option, then commit merged changes and modify commit message: _**git commit**_
 1. Pull the changes from origin: _**git pull --rebase origin**_ (or git fetch origin and git rebase origin/master)
 1. Run tests before push:  _**gradlew clean test**_ and _**gradlew clean slowTest**_
 1. Push the changes to the master branch: _**git push origin master**_
